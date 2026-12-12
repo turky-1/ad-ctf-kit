@@ -1,0 +1,24 @@
+# ── local secrets / per-event config ────────────────────────────────────────
+# config.py holds your real token + team IPs on event day. Never commit it.
+# Ship config.example.py instead; on a fresh clone:  cp config.example.py config.py
+config.py
+
+# ── runtime state & output ──────────────────────────────────────────────────
+state/
+logs/
+loot/
+score_history.json
+STOP
+.ad_history
+*.pcap
+*.log
+
+# ── python caches ───────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+
+# ── generated exploit modules (keep only the curated template + example) ──────
+exploits/*
+!exploits/_template.py
+!exploits/_example_web.py
